@@ -62,36 +62,11 @@
   p { margin: 8px 0; }
   ul, ol { padding-left: 22px; margin: 8px 0; }
   li { margin: 4px 0; }
-  code {
-    background: #eef3ef;
-    border: 1px solid var(--line);
-    border-radius: 4px;
-    padding: 1px 6px;
-    font-size: 0.88em;
-    font-family: Consolas, "SF Mono", Menlo, monospace;
-  }
-  .note {
-    background: #fff7e6;
-    border-left: 4px solid var(--amber);
-    border-radius: 6px;
-    padding: 14px 18px;
-    margin: 20px 0;
-    font-size: 0.95rem;
-  }
-  .placeholder {
-    background: #fff1f1;
-    border-left: 4px solid #d9534f;
-    border-radius: 6px;
-    padding: 12px 18px;
-    margin: 16px 0;
-    font-size: 0.9rem;
-    color: #7c2d2a;
-  }
   table {
     width: 100%;
     border-collapse: collapse;
     margin: 12px 0;
-    font-size: 0.92rem;
+    font-size: 0.95rem;
   }
   th, td {
     text-align: left;
@@ -135,10 +110,9 @@
 <header>
   <div class="wrap">
     <h1>Privacy Policy</h1>
-    <div class="sub">Sudoku for Android (package&nbsp;<code style="background:transparent;border-color:rgba(255,255,255,.3);color:#fff">com.kavax.sudoku</code>)</div>
+    <div class="sub">Sudoku — an Android puzzle game by Kavax Studio</div>
     <div class="meta">
       <span class="pill">Effective: 14 December 2026</span>
-      <span class="pill">Version: 0.8.0</span>
       <span class="pill">Last updated: 14 December 2026</span>
     </div>
   </div>
@@ -150,16 +124,16 @@
     <h2>Contents</h2>
     <ol>
       <li><a href="#overview">Overview</a></li>
-      <li><a href="#collector">Who collects data</a></li>
+      <li><a href="#collector">Who is responsible for your data</a></li>
       <li><a href="#what-we-dont">What we do <em>not</em> collect</a></li>
-      <li><a href="#local">Data stored on your device</a></li>
-      <li><a href="#consent">Consent</a></li>
-      <li><a href="#analytics">Analytics &amp; crash reports</a></li>
+      <li><a href="#local">Data kept on your device</a></li>
+      <li><a href="#consent">Your consent choices</a></li>
+      <li><a href="#analytics">App insights &amp; crash reports</a></li>
       <li><a href="#backup">Cloud backup</a></li>
       <li><a href="#ads">Advertising</a></li>
-      <li><a href="#purchases">Purchases</a></li>
-      <li><a href="#notifications">Notifications</a></li>
-      <li><a href="#sharing">What is shared, with whom, and why</a></li>
+      <li><a href="#purchases">Purchases &amp; subscriptions</a></li>
+      <li><a href="#notifications">Reminders &amp; notifications</a></li>
+      <li><a href="#sharing">Who receives your data, and why</a></li>
       <li><a href="#cookies">Cookies and similar technologies</a></li>
       <li><a href="#children">Children</a></li>
       <li><a href="#rights">Your rights &amp; deleting your data</a></li>
@@ -170,206 +144,186 @@
 
   <h2 id="overview"><span class="num">1.</span> Overview</h2>
   <p>
-    Sudoku is a daily-puzzle game with five variants (Classic, Killer, Sandwich, Thermo and
-    Arrow). Puzzles are generated offline and bundled with the app; the game works
-    fully without an internet connection and does not require an account. This policy
-    explains the small amount of data that can leave your device, the consent controls
-    that gate each of it, and how to delete your data.
+    Sudoku is a daily-puzzle game with five variants (Classic, Killer, Sandwich, Thermo
+    and Arrow). The app works completely offline: all puzzles are already on your device,
+    and solving a puzzle never sends anything to a server. No account is required to play.
   </p>
   <p>
-    The app ships with the same policy in an in-app screen (Settings &rarr; Privacy policy).
-    Where this document and the in-app text differ, this document governs.
+    This policy explains the small amount of information that <em>can</em> leave your
+    device, the choices you control that allow each of them, and how to delete your data.
+    A summary of this policy is also available inside the app.
   </p>
 
-  <h2 id="collector"><span class="num">2.</span> Who collects data</h2>
+  <h2 id="collector"><span class="num">2.</span> Who is responsible for your data</h2>
   <p>
-    <strong>Kavax</strong> (developer of the Sudoku app, package <code>com.kavax.sudoku</code>)
-    is the controller of any personal data processed by the app. Google is a separate
-    processor for the services described in <a href="#analytics">§6</a>,
-    <a href="#backup">§7</a>, <a href="#ads">§8</a> and
-    <a href="#purchases">§9</a> below; you can also manage the ways Google uses your
-    information in your own <a href="https://myaccount.google.com/privacypcenter">Google Account</a>
-    (including <a href="https://adsettings.google.com">Ad Settings</a> for ads).
+    <strong>Kavax Studio</strong> is the developer of Sudoku and is responsible for how
+    the data described in this policy is handled. Certain features rely on Google
+    services (insights, crash reports, cloud backup, advertising and purchases); where
+    Google processes information, you can also manage it directly from your Google
+    account, including <a href="https://myaccount.google.com/privacypcenter">Google's
+    Privacy Center</a> and, for advertising, <a href="https://adsettings.google.com">Ad
+    Settings</a>.
   </p>
 
   <h2 id="what-we-dont"><span class="num">3.</span> What we do <em>not</em> collect</h2>
   <ul>
-    <li>The app requests <strong>no name, email address, phone number, or other identifying details</strong> at any point. There is no sign-up and no account system.</li>
-    <li>We do not collect contacts, photos, location, or device identifiers beyond what the services in §6–§9 need and what you have consented to.</li>
-    <li>All puzzle solving, scoring and statistics happen on your device. Solving a puzzle sends nothing to any server.</li>
+    <li>We never ask for your name, email address, phone number, or any other personal details. There is no sign-up and no account system.</li>
+    <li>We do not collect contacts, photos, location, or any content you see in the app other than what is described in this policy.</li>
+    <li>All gameplay, scoring and statistics stay on your device. Playing the game requires no internet connection and sends no data.</li>
   </ul>
 
-  <h2 id="local"><span class="num">4.</span> Data stored on your device</h2>
-  <p>
-    The app keeps its state in local, encrypted-by-the-platform storage on your device,
-    under keys with a <code>sudoku:</code> prefix. Nothing here is sent anywhere by default.
-  </p>
-  <table>
-    <tr><th>Stored locally</th><th>Purpose</th></tr>
-    <tr><td><code>sudoku:game</code></td><td>Current puzzle: board state, notes, selection, mistakes, hints used, elapsed time</td></tr>
-    <tr><td><code>sudoku:progress</code></td><td>Statistics: puzzles solved, streaks, best times, difficulty distribution</td></tr>
-    <tr><td><code>sudoku:settings</code></td><td>Your preferences: theme, haptics, sound, motion, reminder times</td></tr>
-    <tr><td><code>sudoku:monetization</code></td><td>Consent choices, subscription/hint entitlements and ad-cadence counters</td></tr>
-    <tr><td><code>sudoku:syncMeta</code></td><td>Bookkeeping for the optional cloud backup (last push/pull)</td></tr>
-  </table>
-  <p>
-    The cloud backup in §7 mirrors only <code>sudoku:progress</code>, <code>sudoku:settings</code>
-    and <code>sudoku:game</code> — and only if you enabled it.
-  </p>
+  <h2 id="local"><span class="num">4.</span> Data kept on your device</h2>
+  <p>The app stores its state locally on your phone so you can continue where you left off. This information is kept only on the device and is not sent anywhere by default:</p>
+  <ul>
+    <li><strong>Your current puzzle</strong> — the board as you left it, your notes, mistakes, hints used and time played;</li>
+    <li><strong>Your statistics</strong> — puzzles solved, streaks, best times and difficulty distribution;</li>
+    <li><strong>Your preferences</strong> — theme, sound, haptics, reminder times and similar settings;</li>
+    <li><strong>Your choices</strong> — the consent options below, your subscription status and related limits (such as how many rewarded hints you used today).</li>
+  </ul>
 
-  <h2 id="consent"><span class="num">5.</span> Consent</h2>
+  <h2 id="consent"><span class="num">5.</span> Your consent choices</h2>
   <p>
-    On first launch the app shows a consent screen with three optional features, all
-    <strong>off by default</strong> until you choose them:
+    On first launch the app shows a consent screen offering three optional features.
+    All of them are <strong>off until you turn them on</strong>:
   </p>
   <ul>
-    <li><strong>Anonymous analytics</strong> — usage and crash reports (§6)</li>
-    <li><strong>Cloud backup</strong> — optional cross-device sync (§7)</li>
-    <li><strong>Personalised ads</strong — whether ad requests may be personalised; if you decline, the app asks Google for non-personalised ads only (§8)</li>
+    <li><strong>App insights</strong> — anonymous usage and crash reports (§6)</li>
+    <li><strong>Cloud backup</strong> — keep your progress on your other devices (§7)</li>
+    <li><strong>Personalised ads</strong> — whether ads shown to you may be personalised; if you decline, only non-personalised ads are requested (§8)</li>
   </ul>
   <p>
-    Selecting “Essentials only” turns all three off. You can change each choice later in
-    Settings, and turning a choice off takes effect immediately — analytics events queued
-    while the option was off are discarded, and no ad personalisation signals are sent.
-  </p>
-  <p>
-    For advertising, the app also uses Google’s <strong>User Messaging Platform (UMP)</strong>
-    SDK to honour your <a href="https://consent.google.org">Google Consent Settings</a>
-    (the EU/UK “CCPA/EU” user-listed preferences) before any ad SDK is initialised.
+    Choosing “Essentials only” turns all three off. You can change any choice later in
+    Settings, and the change takes effect immediately — no data is sent while an option
+    is off. For advertising, the app also honours the choices you make in your
+    <a href="https://consent.google.org">Google consent settings</a> before any ad is loaded.
   </p>
 
-  <h2 id="analytics"><span class="num">6.</span> Analytics &amp; crash reports</h2>
-  <p><strong>When:</strong> only while you have enabled <em>Anonymous analytics</em>, and only when the app is built with Firebase configured (until then this feature is inactive and no data is sent).</p>
-  <p><strong>What:</strong> Firebase Analytics receives anonymous, aggregated usage events, and Firebase Crashlytics receives crash diagnostics (stack traces, device model, OS version, app version, memory state). The events sent are a fixed, small set:</p>
+  <h2 id="analytics"><span class="num">6.</span> App insights &amp; crash reports</h2>
+  <p><strong>When:</strong> only while you have enabled <em>App insights</em>.</p>
+  <p>
+    We may collect anonymous usage information to understand how the app is used and to
+    find and fix problems. This includes:
+  </p>
   <ul>
-    <li>app/session open</li>
-    <li>puzzle started / completed / abandoned (with variant, difficulty tier and source — <em>not</em> your answers or board contents)</li>
-    <li>hint used, streak updated</li>
-    <li>purchase, paywall view, restore</li>
-    <li>ads shown, consent changed</li>
+    <li>when you open the app;</li>
+    <li>which puzzles you start, complete or set aside (the variant and difficulty — never your answers or the puzzle content);</li>
+    <li>whether you use hints, and how your streak changes;</li>
+    <li>whether you view or complete a purchase;</li>
+    <li>when ads are shown and when you change your consent choices;</li>
+    <li>crash reports (a description of the problem, your device model, system version and the app version).</li>
   </ul>
   <p>
-    Events carry only lightweight attributes (variant, tier, source). No puzzle data,
-    no statistics values and no text you enter is sent. You can disable collection at
-    any time via the consent screen or in Settings; disabling it also stops Crashlytics
-    from uploading. To review or revoke consent for Google services, visit
-    <a href="https://myaccount.google.com/privacypcenter">Google's Privacy Center</a>.
+    This information does not identify you personally, and no puzzle or statistics
+    content is ever included. You can stop collection at any time by turning off
+    <em>App insights</em>; to review or revoke consent for the Google services involved,
+    visit <a href="https://myaccount.google.com/privacypcenter">Google's Privacy
+    Center</a>.
   </p>
 
   <h2 id="backup"><span class="num">7.</span> Cloud backup</h2>
   <p><strong>When:</strong> only while you have enabled <em>Cloud backup</em>.</p>
   <p>
-    Your progress, settings and in-flight puzzle are mirrored to Google Cloud Firestore
-    in a document scoped to your device’s <strong>anonymous Google ID</strong> (the app signs
-    in anonymously via Firebase Authentication; no email or Google account is linked).
-    Backup is pull-based: when you open the app on a device that has consented to backup,
-    the latest saved state is offered.
+    Your statistics, preferences and puzzle in progress are saved to secure cloud
+    storage so you can continue on another device. The backup is tied to your device
+    with an anonymous identifier — no email address and no Google account are linked.
+    When you open the app on a device with backup enabled, the latest saved state is
+    offered.
   </p>
   <p>
-    You may back up and restore across devices, and you can <strong>delete your cloud copy</strong>
-    at any time from Settings (“Delete all data”), which removes the cloud document and the
-    anonymous account. Google’s
-    <a href="https://policies.google.com/privacy">Privacy Policy</a> describes how Google
-    processes data it receives.
+    You can delete your cloud copy at any time from Settings (“Delete all data”),
+    which removes the backup entirely. Google's
+    <a href="https://policies.google.com/privacy">Privacy Policy</a> describes how
+    Google handles information stored for it.
   </p>
 
   <h2 id="ads"><span class="num">8.</span> Advertising</h2>
   <p>
-    Unless you are subscribed to Pro, the app shows Google <strong>AdMob</strong> ads:
-    <strong>interstitials</strong> (only <em>between</em> puzzles — never mid-solve, capped at
-    one per three solved puzzles and with a 24-hour grace period after your first
-    completion) and <strong>rewarded</strong> ads (opt-in, watching one grants a hint, capped
-    at three per day). No banner or background ads are used.
+    Unless you have a Pro subscription, the app may show ads served by Google
+    (AdMob). We use two formats: full-screen ads shown only <em>between</em> puzzles
+    (never during a solve, and limited in frequency), and optional reward videos in
+    which you can watch an ad to earn a hint, up to three per day. No ads run in the
+    background.
   </p>
   <ul>
-    <li>Ad requests are made only if you have not opted out of ads in the consent screen and you are not a Pro subscriber.</li>
-    <li>If you decline <em>Personalised ads</em>, the app requests non-personalised ads only.</li>
-    <li>Google may use cookies/identifiers in its ad system; manage this via
-      <a href="https://adsettings.google.com">Google Ad Settings</a> or opt out of
-      personalised advertising on most mobile devices via the OS settings (“Limit ad
-      tracking”). You can also opt out of some Google ads using
-      <a href="https://adssettings.google.com">adssettings.google.com</a>.</li>
-    <li>If you have enabled <em>Do Not Track</em> in your browser, Google does not use
-      your Do Not Track signal to serve personalised ads.</li>
-    <li>Google’s use of your data in advertising is described in Google’s
-      <a href="https://policies.google.com/technologies/cookies">Ad Technologies page</a>.</li>
+    <li>Ads are requested only if you have not turned them off in the consent screen and you do not have Pro.</li>
+    <li>If you decline <em>Personalised ads</em>, only non-personalised ads are requested.</li>
+    <li>Google may use information about you in its advertising system; you can manage this in <a href="https://adsettings.google.com">Google Ad Settings</a>, or limit ad tracking in your device settings.</li>
+    <li>Google's use of information in advertising is described in its
+      <a href="https://policies.google.com/technologies/cookies">ad technologies
+      information</a>.</li>
   </ul>
 
-  <h2 id="purchases"><span class="num">9.</span> Purchases</h2>
+  <h2 id="purchases"><span class="num">9.</span> Purchases &amp; subscriptions</h2>
   <p>
-    Subscriptions (Pro monthly / Pro yearly) and one-time items are sold through
-    <strong>Google Play Billing</strong>. Google handles the payment: we never see or
-    process your card details. Google Play records your purchase (subscription state,
-    receipt, purchase time) so it can be restored on new devices; entitlements in the
-    app are verified against Play. Purchasing data is governed by Google Play’s
-    <a href="https://play.google.com/about/privacy">Privacy Policy</a> and the Google
-    Play Terms of Service; subscription refunds follow Google Play’s refund policy.
+    The Pro subscription (monthly and yearly) is sold through Google Play. Google
+    handles the payment — we never see or process your card details. Google Play keeps
+    your purchase information so it can be restored on new devices and so your
+    subscription stays active; purchases are governed by Google Play's
+    <a href="https://play.google.com/about/privacy">Privacy Policy</a> and
+    <a href="https://play.google.com/intl/en_us/terms/">Terms of Service</a>, and
+    subscription refunds follow Google Play's refund policy. You can cancel at any time
+    through your Google Play subscriptions.
   </p>
 
-  <h2 id="notifications"><span class="num">10.</span> Notifications</h2>
+  <h2 id="notifications"><span class="num">10.</span> Reminders &amp; notifications</h2>
   <p>
-    The app can schedule two optional local reminders (daily puzzle, streak risk).
-    These are <strong>local notifications only</strong> — they are created and delivered
-    entirely on your device. No remote push service, notification backend or FCM is used;
-    no notification payload ever leaves your device.
+    The app can show two optional reminders — a daily puzzle reminder and a streak-risk
+    reminder. These are reminders on your own device only: they are created and
+    delivered locally, and no notification service on the internet is involved.
+    Nothing about them is sent anywhere.
   </p>
 
-  <h2 id="sharing"><span class="num">11.</span> What is shared, with whom, and why</h2>
+  <h2 id="sharing"><span class="num">11.</span> Who receives your data, and why</h2>
   <table>
     <tr><th>Recipient</th><th>What</th><th>Why</th></tr>
-    <tr><td>Google — Firebase Analytics / Crashlytics</td><td>Anonymous usage &amp; crash events (§6)</td><td>Product reliability; opt-in only</td></tr>
-    <tr><td>Google — Firestore / Authentication</td><td>Progress, settings, puzzle snapshot; anonymous ID (§7)</td><td>Optional cross-device backup; opt-in only</td></tr>
-    <tr><td>Google — AdMob</td><td>Ad requests, ad interactions; device-level ad identifiers where applicable (§8)</td><td>Display ads</td></tr>
-    <tr><td>Google — Play Billing</td><td>Purchase &amp; subscription state (§9)</td><td>Process your purchase</td></tr>
-    <tr><td>Other app developers</td><td>Nothing.</td><td>—</td></tr>
+    <tr><td>Google — app insights &amp; crash reports</td><td>Anonymous usage events and crash details (§6)</td><td>Reliability; only if you enable App insights</td></tr>
+    <tr><td>Google — cloud storage</td><td>Your statistics, preferences and current puzzle, linked to an anonymous device identifier (§7)</td><td>Optional backup; only if you enable Cloud backup</td></tr>
+    <tr><td>Google — advertising</td><td>Ad requests and interactions; standard device-level advertising identifiers where applicable (§8)</td><td>Display ads</td></tr>
+    <tr><td>Google Play — billing</td><td>Purchase and subscription state (§9)</td><td>Process your purchase</td></tr>
+    <tr><td>Other developers</td><td>Nothing. We do not sell or share your data with other companies.</td><td>—</td></tr>
   </table>
 
   <h2 id="cookies"><span class="num">12.</span> Cookies and similar technologies</h2>
   <p>
-    The app itself does not set cookies (it is a native Android app, not a website).
-    Google’s ad and Firebase SDKs may use device-level identifiers and their own
-    cookies when you interact with Google properties; these are covered by the Google
-    links in §6–§9.
+    Sudoku is a native app and does not use website cookies of its own. The Google
+    services described in §6–§9 may use their own identifiers and cookies when you
+    interact with Google properties; those are covered by the Google links in those
+    sections.
   </p>
 
   <h2 id="children"><span class="num">13.</span> Children</h2>
   <p>
     The app is intended for a general audience and is <strong>not directed at children
     under 13</strong> (or the applicable lower age of digital consent in your
-    jurisdiction). We do not knowingly collect personal data from children. The app
-    does not require an account and collects no name, address or email from anyone.
+    jurisdiction). We do not knowingly collect personal information from children.
+    The app requires no account and never asks anyone for a name, address or email.
   </p>
 
   <h2 id="rights"><span class="num">14.</span> Your rights &amp; deleting your data</h2>
   <ul>
-    <li><strong>Access / review:</strong> all app data is visible in Settings &rarr; Statistics and can be exported locally.</li>
-    <li><strong>Withdraw consent:</strong> toggle any of the three options off at any time (§5); taking effect immediately.</li>
-    <li><strong>Cloud data deletion:</strong> Settings &rarr; “Delete all data” removes local <em>and</em> cloud copies and de-anonymousises the backup identity.</li>
-    <li><strong>Google-side data:</strong> Firebase and Google Play data can be reviewed or deleted in your <a href="https://myaccount.google.com">Google Account</a> (Google Dashboard &rarr; Data &amp; privacy). Ad personalisation is controlled in <a href="https://adsettings.google.com">Ad Settings</a>.</li>
-    <li>Because no account system exists, there is no profile to edit; deleting local data and, if enabled, the cloud document fully erases what we hold about you.</li>
+    <li><strong>Review:</strong> everything the app stores about you is visible inside the app (Statistics and Settings).</li>
+    <li><strong>Change consent:</strong> turn any of the three options on or off at any time (§5); the change applies immediately.</li>
+    <li><strong>Delete everything:</strong> Settings &rarr; “Delete all data” removes your local data and, if enabled, your cloud backup, and ends the anonymous backup identity.</li>
+    <li><strong>Google-side data:</strong> you can review and delete information Google holds for you from your <a href="https://myaccount.google.com">Google Account</a> (Data &amp; privacy), and control ad personalisation in <a href="https://adsettings.google.com">Ad Settings</a>.</li>
+    <li>Because there is no account system, deleting your local data and cloud copy fully erases what we hold about you.</li>
   </ul>
 
   <h2 id="changes"><span class="num">15.</span> Changes to this policy</h2>
   <p>
-    We may update this policy when the app’s features or data handling change. Material
-    changes will be announced in the app (changelog / release notes) before taking effect,
-    and the “Last updated” date above will be revised. Continued use after the change
-    constitutes acceptance; you may always delete your data per §14.
+    We may update this policy when the app's features or data handling change. Material
+    changes will be announced inside the app before they take effect, and the
+    “Last updated” date at the top will be revised.
   </p>
 
   <h2 id="contact"><span class="num">16.</span> Contact</h2>
-  <div class="placeholder">
-    <strong>Publisher: Kavax</strong> —
-    Questions, access or deletion requests:
-    <strong>privacy@kavax.example</strong> <em>(replace with your real support email)</em>.
-  </div>
-  <p style="font-size:.9rem;color:var(--muted)">
-    Mailing address: <em>(add your postal address if you have one; required by Play for the developer identity)</em>.
+  <p>
+    <strong>Kavax Studio</strong><br>
+    Questions, access requests, or requests to delete your data:
+    <a href="mailto:kavaxstudio5@gmail.com">kavaxstudio5@gmail.com</a>
   </p>
 
   <footer>
-    <p>© 2026 Kavax. Sudoku — all puzzle content is generated offline and bundled with the app; no third-party puzzle content is served at runtime.</p>
-    <p>Package: <code>com.kavax.sudoku</code> · In-app copy: Settings &rarr; Privacy policy.</p>
+    <p>© 2026 Kavax Studio. Sudoku — all puzzle content is generated and shipped with the app; nothing puzzle-related is served from the internet.</p>
   </footer>
 
 </div>
