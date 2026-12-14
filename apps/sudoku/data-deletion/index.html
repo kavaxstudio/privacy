@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Delete Your Data — Sudoku by Kavax Studio</title>
+<style>
+  :root {
+    --forest: #1e5c3f;
+    --forest-dark: #16402c;
+    --amber: #f59e0b;
+    --ink: #1f2a24;
+    --muted: #5b6a62;
+    --line: #dce5df;
+    --bg: #fdfcf8;
+    --card: #ffffff;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: "Manrope", "Segoe UI", -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif;
+    line-height: 1.65;
+    font-size: 16px;
+  }
+  .wrap { max-width: 680px; margin: 0 auto; padding: 0 24px 80px; }
+  header { background: var(--forest); color: #fff; padding: 48px 0 36px; }
+  header h1 { margin: 0 0 8px; font-size: 1.9rem; letter-spacing: -0.02em; }
+  header .sub { color: #cfe3d6; font-size: 0.95rem; }
+  h2 { font-size: 1.15rem; color: var(--forest-dark); margin: 36px 0 10px; }
+  p { margin: 8px 0; }
+  ol { padding-left: 22px; margin: 8px 0; }
+  li { margin: 6px 0; }
+  strong { color: var(--forest-dark); }
+  table {
+    width: 100%; border-collapse: collapse; margin: 12px 0; font-size: 0.95rem;
+  }
+  th, td { text-align: left; border: 1px solid var(--line); padding: 8px 12px; vertical-align: top; }
+  th { background: #f2f6f2; color: var(--forest-dark); font-weight: 700; }
+  .step {
+    background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--amber);
+    border-radius: 8px; padding: 14px 18px; margin: 12px 0;
+  }
+  .step .n { font-weight: 800; color: var(--amber); margin-right: 8px; }
+  a { color: var(--forest); }
+  a:hover { color: var(--amber); }
+  .contact {
+    background: #eef3ef; border: 1px solid var(--line); border-radius: 8px;
+    padding: 14px 18px; margin: 24px 0; font-size: 0.95rem;
+  }
+  footer { margin-top: 48px; padding-top: 20px; border-top: 1px solid var(--line); color: var(--muted); font-size: 0.85rem; }
+  @media print { header { background: var(--forest-dark); } }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <h1>Delete your data</h1>
+    <div class="sub">Sudoku by Kavax Studio — how to erase everything the app holds about you</div>
+  </div>
+</header>
+
+<div class="wrap">
+
+  <p>
+    <strong>Sudoku does not require an account</strong> and does not ask for a name,
+    email address or phone number, so there is no profile to close. Everything the
+    app stores about you can be deleted by you, in two places.
+  </p>
+
+  <h2>Step 1 — Delete the data on your device (and your cloud backup, if enabled)</h2>
+  <div class="step"><span class="n">1.</span>Open <strong>Settings</strong> inside the Sudoku app.</div>
+  <div class="step"><span class="n">2.</span>Tap <strong>“Delete all data”</strong>.</div>
+  <div class="step"><span class="n">3.</span>Confirm. The app immediately deletes, on your device: your current puzzle, all statistics and streaks, preferences, consent choices and subscription/hint limits — and, if you had enabled the optional cloud backup, your entire cloud backup and its anonymous backup identity.</div>
+
+  <h2>Step 2 — Delete the data held by Google (optional, only if you used Google services)</h2>
+  <p>
+    The app's optional features (insights, crash reports, cloud backup, ads, purchases)
+    run on Google services. If you enabled any of them, you can review or erase that
+    data in your own Google account:
+  </p>
+  <ul>
+    <li><strong>Insights &amp; crash reports:</strong> <a href="https://myaccount.google.com/privacypcenter">Google Privacy Center</a> → your data → activity, or revoke consent; analytics collection stops immediately in-app when you turn off “App insights” (Settings → consent screen).</li>
+    <li><strong>Ads &amp; personalisation:</strong> <a href="https://adsettings.google.com">Google Ad Settings</a>.</li>
+    <li><strong>Subscription records:</strong> your Pro purchase history is kept by Google Play and cannot be deleted by the app; it can be managed under <a href="https://play.google.com/settings/subscriptions">Google Play subscriptions</a>. Cancelling stops the subscription.</li>
+    <li>Anything else Google holds: <a href="https://myaccount.google.com">myaccount.google.com</a> → Data &amp; privacy.</li>
+  </ul>
+
+  <h2>What is deleted, and what is kept</h2>
+  <table>
+    <tr><th>Data</th><th>What happens</th></tr>
+    <tr><td>Local app data (puzzle, statistics, preferences, consent, entitlements)</td><td>Deleted immediately when you use “Delete all data”</td></tr>
+    <tr><td>Optional cloud backup (statistics, preferences, current puzzle, anonymous device ID)</td><td>Deleted immediately, together with the local data</td></tr>
+    <tr><td>Google analytics / crash reports</td><td>Stopped from being sent the moment you turn off “App insights”; previously sent events can be reviewed/erased via the Google Privacy Center</td></tr>
+    <tr><td>Google Play purchase &amp; subscription records</td><td>Kept by Google Play (legal requirement); you can cancel or remove the app's access to your Play subscription data</td></tr>
+  </table>
+
+  <p>
+    No data is retained by Kavax Studio beyond the cloud backup document itself (deleted
+    above) and the Google-held data you can erase in your own Google account. We do not
+    keep a server copy of your data.
+  </p>
+
+  <div class="contact">
+    <strong>Need help deleting your data?</strong> Email
+    <a href="mailto:kavaxstudio5@gmail.com">kavaxstudio5@gmail.com</a> and we will
+    assist. Because the app stores no personal identity data and no account records,
+    deletion requests are handled by the two steps above.
+  </div>
+
+  <footer>
+    <p>© 2026 Kavax Studio · <a href="/privacy/apps/sudoku/">Sudoku Privacy Policy</a> · <a href="/privacy/apps/sudoku/terms/">Terms of Service</a></p>
+  </footer>
+
+</div>
+</body>
+</html>
